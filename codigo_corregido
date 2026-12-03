@@ -1,0 +1,13 @@
+#!/bin/bash
+
+a="BRAF"
+b="expresion_genica.tsv"
+
+	grep "$a" "$b" > resultados.txt
+
+c=$(wc -l < resultados.txt)
+
+echo "gen_analizado: $a "
+echo "coincidencias_encontradas: " $c
+
+echo Analisis_finalizado >> informe_expresion.txt
